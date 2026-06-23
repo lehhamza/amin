@@ -1,0 +1,12 @@
+/*
+Theme Name: Neonat Audit Theme
+Description: A WordPress theme for medical audits of Neonatology & Biberonnerie.
+Version: 1.0
+Author: Jules
+*/
+
+body { font-family: 'Inter', sans-serif; background: #f8fafc; }
+.scrollbar-hide::-webkit-scrollbar { display: none; }
+.scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+@keyframes fade-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+.animate-in { animation: fade-in 0.2s ease-out; }
